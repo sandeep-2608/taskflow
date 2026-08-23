@@ -1,0 +1,7 @@
+# Dependencies
+/node_modules
+
+# Environment variables (Never commit real credentials)
+.env
+.env.test
+.env*.local
