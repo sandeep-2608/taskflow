@@ -6,7 +6,7 @@ import helmet from "helmet";
 import { errorHandler } from "./middleware/errorHandler.js";
 import { router as apiRouter } from "./routes/index.js";
 import swaggerUi from "swagger-ui-express";
-import swaggerDocument from "./docs/openapi.json" assert { type: "json" };
+import swaggerDocument from "./docs/openapi.json" with { type: "json" };
 
 const app = express();
 
